@@ -1,0 +1,673 @@
+/* Shared page styling intentionally loads after page-local legacy styles. */
+.auth-subtitle {
+  align-self: flex-start;
+  margin: -14px 0 28px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.workout-page,
+.diet-page,
+.profile-container {
+  width: 100%;
+  max-width: 1240px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 120px 32px 64px;
+  background: var(--background);
+  color: var(--text);
+}
+.workout-page .main-content,
+.diet-page .diet-main-content {
+  max-width: none;
+  margin: 0;
+}
+.workout-page .workout-plan {
+  padding: 0;
+}
+.workout-page .workout-plan > .header {
+  padding: 0 0 28px;
+  margin: 0 0 30px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  box-shadow: none;
+  backdrop-filter: none;
+  border-radius: 0;
+  text-align: left;
+}
+.workout-page h1,
+.diet-page h1 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  margin: 10px 0;
+  line-height: 1.15;
+}
+.workout-page .header h2,
+.diet-page .diet-header h2 {
+  text-align: left;
+  color: var(--text);
+  font-weight: 500;
+  font-size: 1.85rem;
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+.workout-page .header .page-intro,
+.diet-page .page-intro {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  margin: 0;
+  line-height: 1.6;
+}
+.workout-page .top-actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: auto;
+  justify-content: flex-start;
+}
+.workout-page .top-actions button {
+  width: auto;
+}
+.workout-page .days-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.workout-page .day-card,
+.workout-page .preferences-card,
+.diet-page .diet-preferences-card,
+.diet-page .diet-meal-card,
+.profile-container .profile-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: none;
+  backdrop-filter: none;
+  transition: border-color 0.2s;
+}
+.workout-page .day-card:hover,
+.workout-page .preferences-card:hover {
+  transform: none;
+  border-color: #505c43;
+  box-shadow: none;
+}
+.workout-page .day-card h3 {
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  text-shadow: none;
+  border-bottom: 1px solid var(--border);
+  margin: 0 0 18px;
+  padding-bottom: 18px;
+}
+.workout-page .day-card h3::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--accent);
+  margin-right: 10px;
+  vertical-align: middle;
+}
+.workout-page .exercises-list {
+  gap: 0;
+}
+.workout-page .exercise-item {
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  padding: 16px 0;
+}
+.workout-page .exercise-item:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.workout-page .exercise-item:hover {
+  transform: none;
+  background: transparent;
+}
+.workout-page .exercise-name {
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+.workout-page .exercise-details {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.workout-page .btn,
+.diet-page .diet-btn,
+.profile-container .edit-button,
+.profile-container .save-button,
+.onboarding-container .btn,
+.workout-page .generate-btn,
+.diet-page .diet-generate-btn {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  border-radius: 9px;
+  padding: 12px 18px;
+  box-shadow: none;
+  animation: none;
+  transition: background-color 0.2s;
+  line-height: 1.4;
+}
+.workout-page .btn.primary,
+.workout-page .generate-btn,
+.diet-page .diet-btn.primary,
+.diet-page .diet-generate-btn,
+.profile-container .edit-button,
+.profile-container .save-button,
+.onboarding-container .btn-primary {
+  background: var(--accent);
+  color: #1e2916;
+  border: 1px solid transparent;
+}
+.workout-page .btn.secondary,
+.diet-page .diet-btn.secondary,
+.onboarding-container .btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  backdrop-filter: none;
+}
+.workout-page .btn:hover,
+.diet-page .diet-btn:hover,
+.profile-container .button-container button:hover,
+.workout-page .generate-btn:hover {
+  transform: none;
+  box-shadow: none;
+  animation: none;
+  filter: brightness(1.08);
+}
+.workout-page .preferences-section h2,
+.diet-page .diet-preferences-card h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  color: var(--text);
+  text-shadow: none;
+}
+.workout-page .preference-item,
+.diet-page .diet-preference-item {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  background: transparent;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+  color: var(--text);
+}
+.workout-page .preference-item:hover {
+  transform: none;
+  background: transparent;
+}
+.workout-page .preference-item span,
+.diet-page .diet-preference-item span {
+  color: var(--muted);
+}
+.workout-page .preferences-summary {
+  gap: 0;
+}
+.workout-page .preferences-summary button {
+  margin-top: 20px;
+}
+.workout-page .form-group {
+  gap: 8px;
+  margin: 0;
+}
+.workout-page .form-group label,
+.diet-page .diet-form-group label {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.workout-page .form-group input,
+.workout-page .exercise-input,
+.workout-page .number-input,
+.diet-page .diet-form-group input {
+  background: #121612;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--text);
+}
+.workout-page .goal-checkbox {
+  background: #121612;
+  border: 1px solid var(--border);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.workout-page .goal-checkbox input,
+.diet-page .diet-preference-checkbox input {
+  accent-color: var(--accent);
+}
+.workout-page .modal-overlay,
+.diet-page .diet-modal-overlay {
+  z-index: 200;
+  padding: 20px;
+  background: #080b08c9;
+  backdrop-filter: blur(7px);
+}
+.workout-page .modal-content,
+.diet-page .diet-modal-content {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  max-width: 520px;
+  width: 100%;
+  padding: 28px;
+  box-shadow: 0 24px 80px #0005;
+}
+.workout-page .modal-content h3,
+.diet-page .diet-modal-content h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+.workout-page .comment-textarea,
+.diet-page .diet-comment-textarea {
+  min-height: 130px;
+  background: #121612;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--text);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  padding: 14px;
+}
+.diet-page .diet-header {
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+}
+.diet-page .diet-daily-macros {
+  padding: 0;
+  background: transparent;
+}
+.diet-page .diet-daily-macros h3 {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+.diet-page .diet-macros-grid {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.diet-page .diet-macro-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  align-items: flex-start;
+  padding: 22px;
+  gap: 14px;
+  box-shadow: none;
+}
+.diet-page .diet-macro-label {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+.diet-page .diet-macro-value {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--text);
+  letter-spacing: -0.04em;
+}
+.diet-page .diet-macro-card:first-child .diet-macro-value {
+  color: var(--accent);
+}
+.diet-page .diet-macro-card:nth-child(2) .diet-macro-value {
+  color: #c2b4fa;
+}
+.diet-page .diet-macro-card:nth-child(3) .diet-macro-value {
+  color: #e5b37c;
+}
+.diet-page .diet-meals-grid {
+  gap: 20px;
+}
+.diet-page .diet-meal-card h3 {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  border-color: var(--border);
+  color: var(--text);
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+.diet-page .diet-meal-content {
+  gap: 20px;
+}
+.diet-page .diet-food-item {
+  background: #121612;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text);
+  line-height: 1.6;
+  padding: 9px 12px;
+}
+.diet-page .diet-meal-macros {
+  justify-content: center;
+  gap: 14px;
+}
+.diet-page .diet-macro-item,
+.diet-page .diet-macro-item span {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+.diet-page .diet-meal-macros .diet-macro-item:first-child {
+  color: var(--accent);
+}
+.profile-container .profile-header {
+  background: transparent;
+  box-shadow: none;
+  margin-bottom: 30px;
+  padding: 10px 0 30px;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border);
+}
+.profile-container .profile-image-container {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 16px;
+}
+.profile-container .profile-image {
+  border: 3px solid #c0ec7040;
+}
+.profile-container .profile-header h1 {
+  color: var(--text);
+  font-size: 2.25rem;
+  letter-spacing: -0.055em;
+  font-weight: 500;
+}
+.profile-container .email {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.profile-container .profile-content {
+  max-width: 850px;
+  margin: auto;
+  gap: 20px;
+}
+.profile-container .profile-section h2 {
+  color: var(--text);
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  margin: 0 0 24px;
+}
+.profile-container .info-item label {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.profile-container .info-item span {
+  color: var(--text);
+  font-size: 1.25rem;
+}
+.profile-container .info-item input {
+  background: #121612;
+  border-color: var(--border);
+  font-size: 1rem;
+}
+.profile-container .goals-grid,
+.profile-container .dietary-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+.profile-container .goal-item,
+.profile-container .dietary-item {
+  background: #121612;
+  border: 1px solid var(--border);
+  padding: 14px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  border-radius: 9px;
+}
+.profile-container .goal-item.active,
+.profile-container .dietary-item.active {
+  background: #c0ec7009;
+  color: var(--accent);
+  border-color: #c0ec7040;
+}
+.profile-container .button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0;
+}
+.profile-container .info-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.login-page-card,
+.signup-page-card,
+#root > .card,
+#root .card:has(.link-container) {
+  width: calc(100% - 32px);
+  max-width: 440px;
+  margin: 135px auto 60px;
+  padding: 36px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 20px 70px #0002;
+}
+.login-page-card form,
+.signup-page-card form,
+.card .card-body form,
+.login-page-card-body {
+  width: 100%;
+}
+.login-page-card .login-page-card-title,
+.signup-page-card .signup-page-title,
+.card:has(.link-container) .card-title {
+  color: var(--text);
+  font-size: 1.75rem;
+  letter-spacing: -0.055em;
+  font-weight: 500;
+  margin: 0 0 30px;
+  text-align: left;
+  align-self: flex-start;
+}
+.login-page-card .login-page-form-group label,
+.signup-page-card .signup-page-form-label,
+.card:has(.link-container) .form-group label {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  margin-bottom: 9px;
+}
+.login-page-card .login-page-form-control,
+.signup-page-card .signup-page-form-control,
+.card:has(.link-container) .form-control {
+  background: #121612;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 1rem;
+  color: var(--text);
+}
+.login-page-card .login-page-button,
+.signup-page-card .signup-page-submit-btn,
+.card:has(.link-container) .button {
+  color: #1e2916;
+  background: var(--accent);
+  padding: 13px;
+  border-radius: 9px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.login-page-card .login-page-button:hover,
+.signup-page-card .signup-page-submit-btn:hover,
+.card:has(.link-container) .button:hover {
+  background: #cff393;
+}
+.login-page-card .login-page-link-container,
+.signup-page-card .signup-page-footer,
+.card:has(.link-container) .link-container {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.login-page-card a,
+.signup-page-card a,
+.card:has(.link-container) a {
+  color: var(--accent);
+}
+.login-page-card .login-page-alert,
+.signup-page-card .signup-page-alert-error,
+.card:has(.link-container) .alert {
+  color: #ffc0b9;
+  background: #432a27;
+  border: 1px solid #6b3c35;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  border-radius: 9px;
+}
+.onboarding-container {
+  background: var(--background);
+  padding-top: 120px;
+  padding-bottom: 50px;
+}
+.onboarding-container .onboarding-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: none;
+  padding: 32px;
+}
+.onboarding-container .form-header h2 {
+  color: var(--text);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+.onboarding-container .progress-bar {
+  background: var(--border);
+  height: 4px;
+}
+.onboarding-container .progress-fill {
+  background: var(--accent);
+}
+.onboarding-container .input-container input {
+  background: #121612;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+.onboarding-container .checkbox-label {
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.onboarding-container .checkbox-label:has(input:checked) {
+  border-color: #c0ec7060;
+  background: #c0ec7008;
+}
+.onboarding-container .checkbox-label input {
+  accent-color: var(--accent);
+}
+.onboarding-container .form-group {
+  gap: 18px;
+  margin: 0;
+}
+.onboarding-container .input-container label {
+  color: var(--muted);
+}
+.onboarding-container .checkbox-label span {
+  color: var(--text);
+}
+.onboarding-container .btn svg {
+  display: none;
+}
+.loading-container,
+.diet-loading-container {
+  min-height: 75vh;
+  color: var(--muted);
+  padding: 110px 20px 40px;
+}
+.loading-spinner {
+  border-color: var(--border);
+  border-left-color: var(--accent);
+  width: 32px;
+  height: 32px;
+}
+.error-container,
+.diet-auth-alert {
+  margin-top: 120px;
+  color: var(--muted);
+}
+.workout-page .alert.error,
+.diet-page .diet-alert.error {
+  background: #432a27;
+  color: #ffc0b9;
+  border: 1px solid #6b3c35;
+  border-radius: 10px;
+  line-height: 1.6;
+  padding: 16px;
+  max-width: none;
+}
+@media (max-width: 1000px) {
+  .workout-page .days-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .diet-page .diet-meal-content {
+    grid-template-columns: 1fr;
+  }
+  .workout-page .workout-plan > .header {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+  }
+}
+@media (max-width: 700px) {
+  .workout-page,
+  .diet-page,
+  .profile-container {
+    padding: 105px 20px 40px;
+  }
+  .workout-page .days-grid,
+  .diet-page .diet-meals-grid {
+    grid-template-columns: 1fr;
+  }
+  .workout-page .workout-plan > .header {
+    text-align: left;
+  }
+  .diet-page .diet-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .diet-page .diet-macros-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .diet-page .diet-macro-card {
+    padding: 18px;
+  }
+  .diet-page .diet-top-actions {
+    width: auto;
+  }
+  .profile-container .info-grid {
+    gap: 12px;
+  }
+  .profile-container .profile-section {
+    padding: 20px;
+  }
+  .profile-container .goals-grid,
+  .profile-container .dietary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .login-page-card,
+  .signup-page-card,
+  #root .card:has(.link-container) {
+    padding: 28px 24px;
+    margin-top: 110px;
+  }
+  .workout-page .exercise-inputs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
